@@ -1,0 +1,31 @@
+# Ignore content folders
+short_*
+*.mp4
+*.webm
+*.wav
+*.mp3
+*.jpg
+*.jpeg
+*.png
+
+# Ignore specific frontend assets
+storytime_frontend/public/*.mp4
+storytime_frontend/public/*.webm
+
+# Ignore system folders
+.gemini/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+
+# Node
+node_modules/
+.next/
+out/
+build/
+.DS_Store
